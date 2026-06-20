@@ -1,0 +1,31 @@
+<div class="config-container">
+  <div class="config-banner">⚙️ Configuración</div>
+
+  <div *ngIf="!autenticado" class="config-login">
+    <p>Ingresa la contraseña para continuar</p>
+    <input
+      type="password"
+      [(ngModel)]="password"
+      placeholder="Contraseña"
+      class="config-input"
+    />
+    <button class="btn-config" (click)="verificarPassword()">🔓 Entrar</button>
+    <p class="config-msg">{{ mensaje }}</p>
+  </div>
+
+  <div *ngIf="autenticado" class="config-panel">
+    <div class="config-seccion">
+      <p class="config-label">📷 URL de la cámara IP</p>
+      <input
+        type="text"
+        [(ngModel)]="nuevaUrl"
+        placeholder="http://192.168.1.x/stream"
+        class="config-input"
+      />
+      <button class="btn-config" (click)="guardarUrl()">💾 Guardar URL</button>
+      <p class="config-msg">{{ mensaje }}</p>
+    </div>
+
+    <button class="btn-cerrar" (click)="cerrar()">🔒 Cerrar sesión</button>
+  </div>
+</div>

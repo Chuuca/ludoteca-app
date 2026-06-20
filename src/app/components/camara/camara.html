@@ -1,0 +1,23 @@
+<div class="camara-container">
+  <div class="camara-banner">
+    <span>📷 Cámara de la Ludoteca</span>
+  </div>
+  <p class="camara-subtitulo">¡Viendo a tus pequeños jugar!</p>
+
+  <div class="camara-frame">
+    <div *ngIf="cargando" class="camara-placeholder">
+      Cargando cámara...
+    </div>
+    <img
+      *ngIf="!cargando && camaraUrl"
+      [src]="camaraUrl"
+      alt="Cámara Ludoteca"
+      class="camara-img"
+    />
+    <div *ngIf="!cargando && !camaraUrl" class="camara-placeholder">
+      Sin URL configurada
+    </div>
+  </div>
+
+  <button class="btn-recargar" (click)="recargar()">🔄 Recargar</button>
+</div>

@@ -1,0 +1,38 @@
+.header {
+  background: #FF7043;
+  padding: 16px 20px;
+  border-radius: 0 0 20px 20px;
+}
+
+.header-logo {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo-sushi {
+  font-size: 36px;
+}
+
+.logo-torii {
+  font-size: 36px;
+}
+
+.header-texto {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.logo-titulo {
+  font-size: 28px;
+  font-weight: bold;
+  color: white;
+  letter-spacing: 1px;
+}
+
+.logo-subtitulo {
+  font-size: 13px;
+  color: #FFF3E0;
+  letter-spacing: 2px;
+}
